@@ -486,3 +486,11 @@ Current status: merged source and green configured CI; production signing/releas
 - Adds persistent Google search/address omnibox; Back, Forward, Reload/Stop, tab switcher and overflow; quick actions for Home, bookmark save/remove, native share, Downloads, new/private tabs, History, Bookmarks and profile/autofill.
 - Chrome account sync, built-in translation, own password vault and extension marketplace are not claimed.
 - Candidate version: 0.3.0-phase1 / versionCode 11. CI, review, merge and signed release are pending. Physical TECNO Pova Slim 5G acceptance remains unverified.
+
+
+# 2026-11-29 — PR #113 merged; release candidate realignment
+- PR #113 merged to Main as commit e9ef598042cc71bb0b736d0b4b39081bb6bc2013. It disables the Bookmark toolbar action for private tabs while preserving controller-side rejection.
+- Main Android CI run #46182599703 passed; Gradle Dependency Verification Bootstrap #46182599708, Gradle Dependency Graph #46182599656, Source SBOM #46182599647 and OSV Scanner Scheduled #46182600023 also passed on the same Main commit.
+- Existing tag v0.3.0-phase1 points to pre-PR Main commit 7b414698caff094c4483f785c465347bbe4a262b. Its Signed Android Release run #46182216666 was skipped because the push actor was not the repository owner. Do not treat it as a signed build of the post-PR Main source.
+- Release-preparation branch proposes versionName 0.3.1-phase1 / versionCode 12 so the next immutable tag can point at the fully reviewed source without moving or reusing v0.3.0-phase1.
+- Signed release, APK/AAB signature and checksum verification, physical-device acceptance, accessibility, 3–4 GB profiling, runtime 16 KB validation and MASVS/MASTG review remain open. No production APK is claimed for this Main revision.
