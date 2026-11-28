@@ -337,3 +337,12 @@ Version 0.2.9-phase1 source is merged on Main; CI passed. This is source/QA read
 - Added Chrome-inspired navigation controls, persistent search/address omnibox, tab switcher and overflow.
 - Added quick actions for Home, bookmark save/remove, native page sharing, Downloads, new/private tabs, History, Bookmarks and profile/autofill.
 - Account sync, built-in translation and a Rivo password vault remain unavailable.
+
+
+## 2026-11-29 — PR #113 privacy correction
+- Private tabs now show the Bookmark toolbar action as disabled; the controller continues to reject private-tab bookmark requests.
+- Main Android CI, dependency verification, dependency graph, source SBOM and OSV checks passed after merge.
+
+## 0.3.1-phase1 — Release candidate preparation
+- Release version alignment to 0.3.1-phase1 / versionCode 12, reserving the immutable v0.3.1-phase1 tag for the post-PR #113 source.
+- Signed production APK/AAB publication is not complete until the owner-triggered release workflow succeeds.
