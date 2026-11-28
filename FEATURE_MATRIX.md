@@ -224,3 +224,12 @@ PR #110 status: Chrome-inspired home and local shortcuts implemented; Android Au
 | Tab switcher and overflow actions | Implemented on PR branch; CI pending | Opens existing Tab Universe and native panels. |
 | Bookmark toggle and Android page sharing | Implemented on PR branch; CI pending | Local bookmark storage; ACTION_SEND shares HTTP(S) URL. |
 | Chrome account sync, Google Translate, built-in password vault | Not implemented | Not represented as available capabilities. |
+
+
+## 2026-11-29 — PR #113 merged
+
+| Feature | Status | Notes |
+|---|---|---|
+| Private-tab bookmark toolbar action | Implemented and merged | Disabled in private tabs; controller-side rejection remains defense-in-depth. Manual device regression remains pending. |
+| Main CI after PR #113 | Passed | Android CI, dependency verification, dependency graph, source SBOM and OSV workflows passed on merge commit e9ef598. |
+| Production release for post-PR #113 Main | Pending | v0.3.0-phase1 points to the pre-merge commit and its release workflow was skipped; next candidate is v0.3.1-phase1 / versionCode 12. |
