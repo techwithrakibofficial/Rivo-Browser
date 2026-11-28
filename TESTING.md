@@ -446,3 +446,10 @@ Latest verified Main CI: run #46171158253 passed all configured steps, including
 - Verify tab counter, overflow destinations, bookmark add/remove, and Android Share sheet payload.
 - On 320 dp width and large font, horizontally scroll the secondary strip without clipping; test all themes, TalkBack, gesture insets and reduced motion.
 - Confirm private browsing does not leak into local History or tab restoration; verify bookmark behavior for private tabs.
+
+
+## 2026-11-29 — PR #113 merged verification
+- Android CI run #46182599703 passed on Main commit e9ef598042cc71bb0b736d0b4b39081bb6bc2013. The run includes Android lint, JVM/unit and Gecko policy tests, release bundle build, static 16 KB checks and Android security instrumentation (see run/job logs for exact step outcomes).
+- Dependency verification bootstrap, dependency graph, source SBOM and OSV Scanner Scheduled workflows passed on the same Main commit.
+- Manual regression still required: open a private tab, verify Bookmark action is visibly disabled and cannot create a bookmark; switch to normal tab and verify bookmark add/remove still works.
+- Release candidate 0.3.1-phase1 / versionCode 12 must pass fresh CI after version bump. Physical Android 16 install, 320 dp/large font, TalkBack, reduced motion, 3–4 GB profiling and runtime 16 KB checks remain pending.

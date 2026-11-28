@@ -566,3 +566,11 @@ Next owner-controlled release gate: create immutable tag `v0.2.9-phase1` at the 
 - Adds persistent omnibox, Back/Forward, Reload/Stop, tab switcher, overflow and quick actions for Home, bookmark toggle, native share, Downloads, new/private tabs, History, Bookmarks and profile/autofill.
 - Overflow exposes existing supported Rivo features only.
 - Candidate version: 0.3.0-phase1 / versionCode 11. Requires fresh CI, review, merge and signed release. Physical-device acceptance remains pending.
+
+
+# 2026-11-29 — Current handoff after PR #113
+- PR #113 is merged; merge commit: e9ef598042cc71bb0b736d0b4b39081bb6bc2013.
+- Main Android CI #46182599703 and dependency verification, dependency graph, SBOM and OSV runs #46182599708, #46182599656, #46182599647 and #46182600023 passed.
+- v0.3.0-phase1 is an immutable tag on the pre-PR source commit 7b414698caff094c4483f785c465347bbe4a262b. Its release workflow was skipped due to the non-owner push actor. Do not reuse or move this tag.
+- Branch chore/0.3.1-release-preparation proposes app version 0.3.1-phase1 / versionCode 12. After CODEOWNER review and green CI, merge it, then create/push v0.3.1-phase1 from merged Main using the repository-owner account. Run Signed Android Release as repository owner and verify both APKs, AAB signatures, signer fingerprint and SHA256SUMS.
+- Physical-device testing and accessibility/performance/security acceptance remain pending; no APK for the latest Main is currently verified.

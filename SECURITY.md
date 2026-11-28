@@ -315,3 +315,9 @@ Latest automated evidence: Android security static audit and Android security in
 ## 2026-11-29 — Toolbar sharing review note
 - Native Share accepts only active HTTP(S) URLs and invokes Android ACTION_SEND with plain-text URL/title. It does not export page content, cookies, credentials or browsing history.
 - Bookmark toggle uses existing local browser storage. Private-tab bookmark behavior must be verified before acceptance.
+
+
+## 2026-11-29 — Private-tab bookmark toolbar policy
+- PR #113 merged at e9ef598042cc71bb0b736d0b4b39081bb6bc2013: toolbar Bookmark is disabled when the active tab is private, matching the existing controller-side private-mode rejection.
+- This is a UI policy correction with defense-in-depth, not a complete privacy audit. Verify no private browsing metadata persists and that normal-tab bookmark behavior remains intact.
+- Main Android CI and OSV/dependency workflows passed after merge. No independent penetration test, complete MASVS/MASTG assessment or certification is claimed. Production-signed build and physical-device validation remain pending.
